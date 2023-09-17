@@ -1,5 +1,5 @@
 const BITLY_API_URL = 'https://api-ssl.bitly.com/v4/shorten';
-const BITLY_API_TOKEN = 'removed-old-key'; 
+const BITLY_API_TOKEN = 'YOUR_BITLY_API_TOKEN'; // Replace with your Bitly API token https://bitly.com/
 
 let latestShortenedURL = "";
 
