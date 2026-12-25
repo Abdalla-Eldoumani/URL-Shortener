@@ -3,10 +3,12 @@ const BITLY_API_TOKEN = 'YOUR_BITLY_API_TOKEN'; // Replace with your Bitly API t
 
 let latestShortenedURL = "";
 
-chrome.contextMenus.create({
-    id: "shortenURL",
-    title: "Shorten URL",
-    contexts: ["page"]
+chrome.runtime.onInstalled.addListener(() => {
+    chrome.contextMenus.create({
+        id: "shortenURL",
+        title: "Shorten URL",
+        contexts: ["page"]
+    });
 });
 
 chrome.contextMenus.onClicked.addListener((info, tab) => {
